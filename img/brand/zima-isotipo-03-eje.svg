@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="Zima Estudio - Isotipo Propuesta 03 Eje Arquitectónico">
+  <title>Zima Estudio — Propuesta 03: Eje Arquitectónico</title>
+  <!-- Fondo oscuro profundo -->
+  <rect width="800" height="800" fill="#0F172A"/>
+
+  <!-- Isotipo Z de proporción suiza 5:6 (220..580 x 184..616) con viga de horizonte central -->
+  <g id="zima-mark-eje">
+    <!-- Mitad arquitectónica superior -->
+    <polygon points="220,184 580,184 580,244 490,352 390,352 466.67,260 220,260" fill="#F8FAFC"/>
+    <!-- Mitad arquitectónica inferior -->
+    <polygon points="310,448 410,448 333.33,540 580,540 580,616 220,616 220,556" fill="#F8FAFC"/>
+    <!-- Viga de horizonte / eje estructural en azul eléctrico -->
+    <rect x="260" y="378" width="280" height="44" fill="#38BDF8"/>
+  </g>
+</svg>
